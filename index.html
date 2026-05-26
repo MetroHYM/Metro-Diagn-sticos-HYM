@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPS Laboratorio Clínico - Servicios de Salud y Apoyo Diagnóstico</title>
+    <meta name="description" content="Servicios de laboratorio clínico, consulta médica general, medicina laboral, citologías y suministro de insumos en el Magdalena Medio. Calidad y compromiso humano.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Favicon (using same logo as shortcut icon) -->
+    <link rel="shortcut icon" href="https://res.cloudinary.com/dbm9wvfut/image/upload/v1779831983/logo_2023_JPG.jpg_so1m1p.jpg" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header" id="header">
+        <div class="container navbar-container">
+            <a href="#inicio" class="logo-area">
+                <img src="https://res.cloudinary.com/dbm9wvfut/image/upload/v1779831983/logo_2023_JPG.jpg_so1m1p.jpg" alt="IPS Laboratorio Clínico Logo" class="logo-img">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#quienes-somos" class="nav-link">Quiénes Somos</a></li>
+                    <li><a href="#mision-vision" class="nav-link">Misión y Visión</a></li>
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://wa.me/573219196920?text=Hola,%20quisiera%20agendar%20una%20cita%20o%20solicitar%20información." target="_blank" class="btn btn-primary btn-nav">
+                    <span>Agendar Cita</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="whatsapp-icon-btn"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menú de navegación">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="inicio">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Atención oportuna y alta calidad</span>
+                <h1>Cuidamos tu salud con precisión y <span class="text-gradient">calidez humana</span></h1>
+                <p>Brindamos soluciones integrales en salud diagnóstica y medicina preventiva. Con tecnología de vanguardia y un equipo comprometido con tu bienestar y tranquilidad.</p>
+                <div class="hero-btns">
+                    <a href="#contacto" class="btn btn-primary">Escríbenos ahora</a>
+                    <a href="#servicios" class="btn btn-secondary">Conocer servicios</a>
+                </div>
+                <div class="hero-features">
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span class="feature-text">Resultados precisos</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span class="feature-text">Atención humanizada</span>
+                    </div>
+                    <div class="hero-feature-item">
+                        <span class="feature-icon">✓</span>
+                        <span class="feature-text">Suministros médicos</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="main-card-illustration">
+                    <div class="floating-badge badge-1">
+                        <div class="f-badge-icon">🔬</div>
+                        <div class="f-badge-info">
+                            <h4>Precisión</h4>
+                            <p>Tecnología avanzada</p>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <div class="f-badge-icon">🤝</div>
+                        <div class="f-badge-info">
+                            <h4>Confianza</h4>
+                            <p>Procesos certificados</p>
+                        </div>
+                    </div>
+                    <!-- Modern wellness and health image representing the clinic -->
+                    <div class="illustration-graphic">
+                        <img src="medico_confianza.png" alt="Bienestar y Salud IPS" class="hero-avatar-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos Section -->
+    <section class="quienes-somos" id="quienes-somos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Nuestra Identidad</span>
+                <h2>Quiénes Somos</h2>
+                <div class="header-divider"></div>
+            </div>
+            
+            <div class="grid-2-col col-align-center">
+                <div class="quienes-text-card">
+                    <p class="lead-text">Transformamos la atención en salud a través de servicios confiables, tecnología y compromiso humano.</p>
+                    <p>Somos una IPS enfocada en brindar soluciones integrales en laboratorio clínico, medicina general, citologías y medicina laboral, garantizando atención oportuna y altos estándares de calidad.</p>
+                    <p>Complementamos nuestros servicios con el suministro de insumos y reactivos especializados para el sector salud, convirtiéndonos en aliados estratégicos para clínicas, laboratorios y empresas.</p>
+                    <div class="quote-box">
+                        <p class="quote-text">"Nuestra misión es generar confianza, precisión y bienestar en cada proceso."</p>
+                    </div>
+                </div>
+                
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon green">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M22 4s-.7 2.1-2 3.4c-.8.8-2 1.2-3 1.2s-2.2-.4-3-1.2C13 6.1 12 4 12 4s-.7 2.1-2 3.4c-.8.8-2 1.2-3 1.2s-2.2-.4-3-1.2C3.1 6.1 2 4 2 4"/></svg>
+                        </div>
+                        <h3>Alta Oportunidad</h3>
+                        <p>Tiempos de entrega rápidos y agendamientos ágiles.</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Resultados Confiables</h3>
+                        <p>Análisis precisos respaldados por tecnología moderna y control constante.</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon blue">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Compromiso Humano</h3>
+                        <p>Atención empática orientada a la comodidad del usuario.</p>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon green">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4-4-4m-8 8h12"/></svg>
+                        </div>
+                        <h3>Aliado Estratégico</h3>
+                        <p>Distribución confiable de insumos para el sector salud.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión y Visión Section -->
+    <section class="mision-vision" id="mision-vision">
+        <div class="container">
+            <div class="mision-vision-grid">
+                <!-- Mision Card -->
+                <div class="mv-card">
+                    <div class="mv-card-header">
+                        <div class="mv-icon-wrapper col-green">
+                            <!-- Target/Archery Arrow icon representation -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        </div>
+                        <h2>Nuestra Misión</h2>
+                    </div>
+                    <p class="mv-card-body">
+                        Ser líderes en la prestación de Servicios de salud y apoyo diagnóstico, brindando a la comunidad servicios integrales Consulta externa, laboratorio clínico, medicina laboral, confiables, eficaces y eficientes, a fin de ofrecer oportunidad, seguridad y garantía de Calidad dirigidas a la satisfacción total de nuestros usuarios.
+                    </p>
+                    <div class="mv-card-accent border-green"></div>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="mv-card">
+                    <div class="mv-card-header">
+                        <div class="mv-icon-wrapper col-blue">
+                            <!-- Vision/Eye/Compass icon representation -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <h2>Nuestra Visión</h2>
+                    </div>
+                    <p class="mv-card-body">
+                        En el 2030 ser una institución líder en brindar servicios integrales en consulta médica general, medicina laboral, laboratorio clínico, con base a la capacitación y actualización tecnológica y científica, a los procesos de mejoramiento continuo que direccionen el cumplimiento de los estándares de Calidad de la atención en Salud de nuestros usuarios en la región del Magdalena medio.
+                    </p>
+                    <div class="mv-card-accent border-blue"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="servicios" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Lo Que Ofrecemos</span>
+                <h2>Nuestros Servicios</h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <div class="servicios-grid">
+                
+                <!-- Service 1: Consulta médica general -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2.5 3.19-2.5 5.5h20c0-2.31-1-4.24-2.5-5.5"/><path d="M12 2C8.69 2 6 4.69 6 8s2.69 6 6 6 6-2.69 6-6-2.69-6-6-6z"/><path d="M12 14v4M9 18h6"/></svg>
+                    </div>
+                    <h3>Consulta Médica General</h3>
+                    <p>Atención médica de primer contacto orientada a la prevención, diagnóstico oportuno y tratamiento efectivo de diversas patologías cotidianas con profesionalismo.</p>
+                    <a href="#contacto" class="service-link">Consultar &rarr;</a>
+                </div>
+
+                <!-- Service 2: Laboratorio clínico -->
+                <div class="service-card highlighted">
+                    <div class="badge-card-highlight">Recomendado</div>
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v12"/><path d="M18 3v12"/><path d="M3 12h18"/><path d="M12 3v18"/><circle cx="12" cy="12" r="9"/></svg>
+                    </div>
+                    <h3>Laboratorio Clínico</h3>
+                    <p>Realizamos análisis clínicos con precisión científica y procesamiento tecnológico de vanguardia, asegurando resultados confiables y oportunos para la toma de decisiones médicas.</p>
+                    <a href="#contacto" class="service-link">Consultar &rarr;</a>
+                </div>
+
+                <!-- Service 3: Medicina laboral -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 16l2 2 4-4"/></svg>
+                    </div>
+                    <h3>Medicina Laboral</h3>
+                    <p>Evaluaciones de aptitud física, exámenes ocupacionales de ingreso, periódicos y de retiro. Diseñados para velar por la salud y seguridad de los trabajadores de tu empresa.</p>
+                    <a href="#contacto" class="service-link">Consultar &rarr;</a>
+                </div>
+
+                <!-- Service 4: Citologías vaginales -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v12M8 10h8"/></svg>
+                    </div>
+                    <h3>Citologías Vaginales</h3>
+                    <p>Pruebas preventivas esenciales realizadas por personal especializado bajo estrictos estándares de privacidad y cuidado, promoviendo el bienestar y la detección temprana.</p>
+                    <a href="#contacto" class="service-link">Consultar &rarr;</a>
+                </div>
+
+                <!-- Service 5: Suministro de insumos y reactivos -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <h3>Suministro de Insumos</h3>
+                    <p>Suministramos reactivos químicos y material médico especializado de alta fidelidad, convirtiéndonos en el aliado logístico idóneo para laboratorios y centros de salud de la región.</p>
+                    <a href="#contacto" class="service-link">Consultar &rarr;</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Estamos Para Ayudarte</span>
+                <h2>Contacto e Información</h2>
+                <div class="header-divider"></div>
+            </div>
+
+            <div class="grid-2-col">
+                <!-- Contact info cards -->
+                <div class="contacto-info">
+                    <div class="info-intro">
+                        <h3>Comunícate con Nosotros</h3>
+                        <p>Resuelve tus dudas, agenda tus exámenes médicos o cotiza insumos especializados. Nuestro equipo está listo para ofrecerte la atención oportuna que necesitas.</p>
+                    </div>
+                    
+                    <div class="contacto-details-list">
+                        <!-- Detail 1 -->
+                        <div class="detail-item">
+                            <div class="detail-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Dirección Principal</h4>
+                                <p>Calle 75a N 31-50 Barrio Luis Eleazar</p>
+                                <span class="detail-meta">Magdalena Medio, Colombia</span>
+                            </div>
+                        </div>
+
+                        <!-- Detail 2 -->
+                        <div class="detail-item">
+                            <div class="detail-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Teléfono Fijo</h4>
+                                <p><a href="tel:6100117" class="interactive-link">6100117</a></p>
+                                <span class="detail-meta">Atención telefónica de Lunes a Sábado</span>
+                            </div>
+                        </div>
+
+                        <!-- Detail 3 -->
+                        <div class="detail-item">
+                            <div class="detail-icon-box whatsapp-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                            </div>
+                            <div class="detail-content">
+                                <h4>WhatsApp Directo</h4>
+                                <p><a href="https://wa.me/573219196920?text=Hola,%20quisiera%20agendar%20una%20cita%20o%20solicitar%20información." target="_blank" class="interactive-link">3219196920</a></p>
+                                <span class="detail-meta">Respuesta inmediata por chat</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Map visual representation instead of a heavy script -->
+                    <div class="simulated-map">
+                        <div class="map-overlay">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="map-pin-pulse"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span class="map-label">Calle 75a N 31-50, Barrio Luis Eleazar</span>
+                            <a href="https://maps.google.com/?q=Calle+75a+N+31-50+Barrio+Luis+Eleazar" target="_blank" class="btn btn-secondary btn-sm">Ver en Google Maps</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact form -->
+                <div class="contacto-form-container">
+                    <h3>Envíanos un Mensaje</h3>
+                    <p>Diligencia el formulario y nos pondremos en contacto contigo a la brevedad posible.</p>
+                    
+                    <form class="contacto-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre Completo *</label>
+                            <input type="text" id="name" name="name" placeholder="Ej. María Pérez" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="Ej. maria@correo.com" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Teléfono / Celular *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Ej. 321 000 0000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Servicio de Interés</label>
+                                <select id="service" name="service">
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="consulta">Consulta Médica General</option>
+                                    <option value="laboratorio">Laboratorio Clínico</option>
+                                    <option value="laboral">Medicina Laboral</option>
+                                    <option value="citologia">Citologías Vaginales</option>
+                                    <option value="insumos">Suministro de Insumos/Reactivos</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje / Consulta *</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Formulario</button>
+                    </form>
+                    
+                    <!-- Success modal or inline card (hidden by default) -->
+                    <div class="form-success-card" id="formSuccessMessage" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>¡Mensaje Enviado con Éxito!</h3>
+                        <p>Gracias por comunicarte con la IPS Laboratorio Clínico. Un asesor se pondrá en contacto contigo en breve para brindarte soporte personalizado.</p>
+                        <button class="btn btn-secondary btn-sm" id="resetFormBtn">Enviar otro mensaje</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#inicio" class="logo-area light">
+                    <img src="https://res.cloudinary.com/dbm9wvfut/image/upload/v1779831983/logo_2023_JPG.jpg_so1m1p.jpg" alt="IPS Laboratorio Clínico Logo" class="logo-img">
+                </a>
+                <p class="footer-desc">Comprometidos con la salud y el bienestar en la región del Magdalena Medio a través de precisión diagnóstica e insumos de primer nivel.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                    <li><a href="#mision-vision">Misión y Visión</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-hours">
+                <h4>Horario de Atención</h4>
+                <p><strong>Lunes a Viernes:</strong> 6:00 AM - 6:00 PM</p>
+                <p><strong>Sábados:</strong> 6:00 AM - 1:00 PM</p>
+                <p><strong>Domingos y Festivos:</strong> Cerrado</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright">&copy; 2026 IPS Laboratorio Clínico. Todos los derechos reservados.</p>
+                <p class="credits">Desarrollado con altos estándares de calidad.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
